@@ -30,6 +30,10 @@ The [Ethereum Virtual Machine OpenPGP Key Server](
   https://github.com/themartiancompany/evm-openpgp-keyserver)
 manuals.
 
+Manuals are available in HTML format on this repository's
+[Github Pages](
+  https://themartiancompany.github.io/evm-openpgp-keyserver).
+
 ## Installation
 
 The manuals in this source repo

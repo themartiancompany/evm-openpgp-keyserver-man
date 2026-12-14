@@ -122,16 +122,16 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-openpgp-key-publish
-* evm-gpg
-* evm-gpg-decrypt
-* evm-gpg-key-address-check
-* evm-gpg-signature-verify
-* evm-wallet
-* evm-contract-call
-* libevm
-* gpg-key-info
-* gpg-signature-info
-* gpg-signature-verify
+:man:`evm-openpgp-key-publish`
+:man:`evm-gpg`
+:man:`evm-gpg-decrypt`
+:man:`evm-gpg-key-address-check`
+:man:`evm-gpg-signature-verify`
+:man:`evm-wallet`
+:man:`evm-contract-call`
+:man:`libevm`
+:man:`gpg-key-info`
+:man:`gpg-signature-info`
+:man:`gpg-signature-verify`
 
 .. include:: variables.rst
